@@ -106,10 +106,10 @@ class $modify(PlayerObject) {
 };
 
 class $modify(PlayLayer) {
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
         g_ghost = nullptr;
         g_pending = {};
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
+        if (!PlayLayer::init(level, dontCreateObjects)) return false;
         g_ghost = PlayerObject::create(1, 1, this, this, true);
         g_ghost->setVisible(false);
         m_objectLayer->addChild(g_ghost);
