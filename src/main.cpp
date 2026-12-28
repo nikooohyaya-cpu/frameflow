@@ -106,6 +106,9 @@ class $modify(PlayerObject) {
 };
 
 class $modify(PlayLayer) {
+        static void onModify(auto& self) {
+        (void) self.setHookPriorityPre("PlayLayer::destroyPlayer", Priority::First);
+    }
     bool init(GJGameLevel* level, bool dontCreateObjects) {
         g_ghost = nullptr;
         g_pending = {};
