@@ -1,0 +1,15 @@
+{
+  "geode": "6.0.0",
+  "gd": { "win": "2.2091", "android": "2.2091" },
+  "version": "v0.1.0",
+  "id": "me.frameflow",
+  "name": "FrameFlow",
+  "developer": "me",
+  "description": "Cheat: delays early clicks and releases until they survive (1-8 frames).",
+  "settings": {
+    "enabled": { "type": "bool", "name": "Enabled", "default": true },
+    "frames": { "type": "int", "name": "Frames (60 FPS)", "default": 2, "min": 1, "max": 8,
+                "control": { "slider": true, "slider-step": 1 } },
+    "safe-mode": { "type": "bool", "name": "Safe mode (don't save progress)", "default": true }
+  }
+}
